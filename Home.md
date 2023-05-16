@@ -1,1 +1,1 @@
-Welcome to the C5 wiki!
+Welcome to the C5 wiki page!
