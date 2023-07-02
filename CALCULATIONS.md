@@ -1,11 +1,135 @@
- ### FOR SERVO MOTOR
-**Radius of pill cointainer=1.5cm**
+ ### LOAD ON SERVO MOTOR
 
-**height of pill cointainer=10cm**
+### For Pill container
+radius of pill container=1.5cm
 
-**density of pill cointainer=1330g/cm^3**
+height of pill container=10cm
 
-**volume=pi*r*r*h**
-        =(3.14)*(1.5)*(1.5)*(10)
-        =70.65cm^3
+density of pill container=1.38g/cm^3
+
+volume of the pill container=pi * r * r *h
+
+                            =3.14 *1.5 *1.5 *10
+                            =70.65cm^3
+Mass =volume *density
+     
+     =70.5 *1.38
+     =97.497g
+     =0.09749kg
+### for foam sheet
+length=5cm
+
+breadth=5cm
+
+height=5mm=0.5cm
+
+density =0.42g/cm^3
+
+volume=l *b *h
+
+     =5 *5 *0.5
+     =12.5cm^3
+mass=volume *density
+
+    =12.5 * 0.42
+    =5.25g
+    =0.00525kg
+
+total mass=0.09749+0.00525
+          =0.10274kg
+
+force=coefficient friction *mass *gravity
+
+     =0.2 *0.10274 *9.8
+     =0.2012kg *9.806
+     =1.97N
+
+Torque=force *r *fos
+
+      =1.97 *0.02 *1.2
+      =0.04728 N-m
+      =0.04728/0.098
+      =0.489
+
+### LOAD ON DC MOTOR
+### for cotton container
+length=15cm 
+
+breadth=5cm
+
+height=5cm
+
+volume=l *b *h
+     
+     =15 *5 *5
+     =375cm^3
+
+Density =1.19g/cm^3
+
+mass=volume *density
+    
+    =375 *1.19
+    =446.25g
+    =0.44625kg
+
+## For conveyor belt
+
+Length=25cm
+
+breadth=7cm
+
+height=5cm
+
+volume=l *b *h
+      
+      =25 *7 *5
+      =875cm^3
+
+Density =1.15g/cm^3
+
+Mass= volume *density
+
+    =875 *1.15
+    =1006.25g
+    =1.0062 kg
+
+### For shafts
+
+Radius =0.5cm h=5cm
+
+Volume=pi *r *r *h
+
+      =3.14 *0.5 *0.5 *5
+      =3.925cm^3
+
+density=1.2g/cm^3
+
+Mass =volume*density
+
+    =3.925 *1.2
+    =4.71g
+    =0.00471kg
+for 2 shafts
+ 
+    = 0.00471 *2
+    =0.00942kg
+
+Total mass =0.44625+1.00625+0.00942
+           =1.46192 kg
+
+force= coefficient friction *mass *gravity
+
+     =0.2 *1.46 *9.8
+     =2.8616 kg
+     =2.8616 *9.806
+     =28.06 N
+
+Torque = force *r *fos
+
+       =28.06 *5 *10^-3 *1.2
+       =0.168 N-m
+       =0.168/0.098
+       =1.71kg-cm
+
+ 
 
