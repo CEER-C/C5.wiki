@@ -49,7 +49,7 @@ Torque=force *r *fos
       =1.97 *0.02 *1.2
       =0.04728 N-m
       =0.04728/0.098
-      =0.489
+      =0.489 kg-cm
 
 ### LOAD ON DC MOTOR
 ### for cotton container
@@ -130,6 +130,8 @@ Torque = force *r *fos
        =0.168 N-m
        =0.168/0.098
        =1.71kg-cm
+
+
 
  
 
