@@ -40,4 +40,6 @@ Yearly carbon footprint
 
                   =40.79167
 
+Totally 40.79167 CO2 will be produced per year.
+
 
